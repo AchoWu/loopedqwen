@@ -9,6 +9,7 @@
 !/env.sh
 !/install_mac.sh
 !/install_cuda.sh
+!/requirements.sh
 !/requirements.txt
 !/looped_qwen38.py
 !/looped_qwen38_flash.py
